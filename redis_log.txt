@@ -1,0 +1,132 @@
+[2025-10-15 17:22:43] Command: SET name Dhanu | Result: OK
+[2025-10-15 17:22:47] Command: GET name | Result: Dhanu
+[2025-10-15 17:22:52] Command: EXPIRE name 5 | Result: Expiry set for 5 seconds
+[2025-10-15 17:22:55] Command: TTL name | Result: ERROR: Unknown command
+[2025-10-15 17:23:03] Command: SAVE | Result: Data saved successfully.
+[2025-10-15 17:23:07] Command: EXIT | Result: Client disconnected
+[2025-10-15 17:37:07] Command: SET name Dhanu | Result: OK
+[2025-10-15 17:43:28] Command: SET name Dhanu | Result: OK
+[2025-10-15 17:43:33] Command: GET name | Result: Dhanu
+[2025-10-15 17:43:39] Command: EXPIRE name 5 | Result: Expiry set for 5 seconds
+[2025-10-15 17:43:48] Command: TTL name | Result: No TTL
+[2025-10-15 17:43:59] Command: LPUSH mylist A | Result: OK
+[2025-10-15 17:44:05] Command: RPUSH mylist B | Result: OK
+[2025-10-15 17:44:12] Command: LRANGE mylist 0 -1 | Result: 0) A
+1) B
+
+[2025-10-15 17:44:22] Command: SAVE | Result: Data saved successfully.
+[2025-10-15 17:44:28] Command: EXIT | Result: ERROR: Unknown command
+[2025-10-16 15:59:45] Command: SET name Lucky | Result: OK
+[2025-10-16 15:59:51] Command: GET name | Result: Lucky
+[2025-10-16 16:00:03] Command: SET name Dhanu | Result: OK
+[2025-10-16 16:00:09] Command: GET name | Result: Dhanu
+[2025-10-16 16:02:27] Command: DEL name | Result: Deleted
+[2025-10-16 16:02:32] Command: GET name | Result: (nil)
+[2025-10-16 16:02:42] Command: SET session token123 | Result: OK
+[2025-10-16 16:02:48] Command: EXPIRE session 5 | Result: Expiry set for 5 seconds
+[2025-10-16 16:02:52] Command: TTL session | Result: 1
+[2025-10-16 16:02:57] Command: TTL session | Result: No TTL
+[2025-10-16 16:03:20] Command: TTL session | Result: No TTL
+[2025-10-16 16:03:33] Command: KEYS | Result: ERROR: Unknown command
+[2025-10-16 16:03:40] Command: LPUSH mylist A | Result: OK
+[2025-10-16 16:03:45] Command: LPUSH mylist B | Result: OK
+[2025-10-16 16:03:49] Command: RPUSH mylist C | Result: OK
+[2025-10-16 16:03:53] Command: LRANGE mylist | Result: ERROR: Invalid start/end
+[2025-10-16 16:04:08] Command: HELLO | Result: ERROR: Unknown command
+[2025-10-16 16:04:16] Command: EXIT | Result: Client disconnected
+[2025-10-20 11:54:36] Command: help | Result: [36m--- Mini Redis Command Reference ---[0m
+[33mSET key value[0m      ? Store a string value
+[33mGET key[0m            ? Retrieve a string value
+[33mDEL key[0m            ? Delete a key
+[33mEXISTS key[0m         ? Check if key exists
+[33mTYPE key[0m           ? Get the data type of key
+[33mEXPIRE key seconds[0m ? Set expiration (TTL)
+[33mTTL key[0m            ? Get remaining TTL in seconds
+[33mLPUSH key value[0m    ? Push element to head of list
+[33mRPUSH key value[0m    ? Push element to tail of list
+[33mLPOP key[0m           ? Pop from head of list
+[33mRPOP key[0m           ? Pop from tail of list
+[33mLRANGE key start end[0m ? Display range of list
+[33mCLEAR[0m              ? Clear all keys
+[33mHELP[0m               ? Show this help message
+[33mEXIT[0m               ? Quit the client
+
+[2025-10-20 11:54:47] Command: set name Dhanu | Result: OK
+[2025-10-20 11:54:55] Command: get name | Result: Dhanu
+[2025-10-20 11:55:05] Command: expire name 5 | Result: Expiry set for 5 seconds
+[2025-10-20 11:55:13] Command: ttl name | Result: No TTL
+[2025-10-20 15:23:32] Command: SET name Dhanu | Result: OK
+[2025-10-20 15:23:36] Command: SAVE | Result: Data saved successfully.
+[2025-10-20 15:23:41] Command: CLEAR | Result: All keys cleared
+[2025-10-20 15:23:47] Command: LOAD | Result: Data loaded successfully.
+[2025-10-20 15:23:54] Command: GET name | Result: Dhanu
+[2025-10-20 15:24:00] Command: HELP | Result: [33mAvailable Commands:[0m
+[36mSTRING:[0m SET key value | GET key | DEL key | EXISTS key | TYPE key
+[36mLIST:[0m LPUSH key value | RPUSH key value | LPOP key | RPOP key | LRANGE key start end
+[36mEXPIRY:[0m EXPIRE key seconds | TTL key
+[36mSYSTEM:[0m SAVE | LOAD | CLEAR | HELP | EXIT
+
+[2025-10-20 15:24:06] Command: EXIT | Result: Client disconnected
+[2025-10-21 20:40:33] Data loaded from mini_redis_data.txt
+[2025-10-21 20:40:33] Server started
+[2025-10-22 17:35:16] Data loaded successfully from mini_redis_data.txt
+[2025-10-22 17:35:34] Command: SET | Key: test | Value: 1 | Result: OK
+[2025-10-22 17:35:34] Command: SET test 1 | Result: OK
+[2025-10-22 17:35:52] Command: EXPIRE | Key: test | Value: 3 | Result: Expiry set for 3 seconds
+[2025-10-22 17:35:52] Command: EXPIRE test 3 | Result: Expiry set for 3 seconds
+[2025-10-22 17:35:54] Command: GET | Key: test | Value:  | Result: 1
+[2025-10-22 17:35:54] Command: GET test | Result: 1
+[2025-10-22 17:35:56] [EXPIRED] Key 'test' removed.
+[2025-10-23 17:49:38] Data loaded successfully from mini_redis_data.txt
+[2025-10-23 17:51:54] Data loaded successfully from mini_redis_data.txt
+[2025-10-23 18:04:28] Command: SET name dhanu | Result: OK
+[2025-10-23 18:04:34] Command: GET name | Result: dhanu
+[2025-10-23 18:04:49] Command: EXPIRE name 5 | Result: Expiry set for 5 seconds
+[2025-10-23 18:04:51] Command: TTL name | Result: 3
+[2025-10-23 18:04:57] Command: HELP | Result: Available commands:
+  SET key value          -> Set a string value
+  GET key                -> Get a string value
+  DEL key                -> Delete key
+  EXISTS key             -> Check if key exists
+  TYPE key               -> Get key type (string/list)
+  EXPIRE key seconds     -> Set key expiry time
+  TTL key                -> Get remaining time-to-live
+  LPUSH key value        -> Push value to left of list
+  RPUSH key value        -> Push value to right of list
+  LPOP key               -> Pop first element of list
+  RPOP key               -> Pop last element of list
+  LRANGE key start end   -> Get list elements in range
+  CLEAR                  -> Remove all keys
+  SAVE                   -> Save data to file
+  HELP                   -> Show this help text
+  EXIT / QUIT            -> Close mini_redis
+
+[2025-10-23 18:05:05] Command: EXIT | Result: Client disconnected
+[2025-10-23 18:10:30] Command: set name dhanu | Result: OK
+[2025-10-23 18:10:35] Command: get name | Result: dhanu
+[2025-10-23 18:10:45] Command: expire name 5 | Result: Expiry set for 5 seconds
+[2025-10-23 18:10:46] Command: ttl name | Result: 4
+[2025-10-23 18:10:51] Command: help | Result: Available commands:
+  SET key value          -> Set a string value
+  GET key                -> Get a string value
+  DEL key                -> Delete key
+  EXISTS key             -> Check if key exists
+  TYPE key               -> Get key type (string/list)
+  EXPIRE key seconds     -> Set key expiry time
+  TTL key                -> Get remaining time-to-live
+  LPUSH key value        -> Push value to left of list
+  RPUSH key value        -> Push value to right of list
+  LPOP key               -> Pop first element of list
+  RPOP key               -> Pop last element of list
+  LRANGE key start end   -> Get list elements in range
+  CLEAR                  -> Remove all keys
+  SAVE                   -> Save data to file
+  HELP                   -> Show this help text
+  EXIT / QUIT            -> Close mini_redis
+
+[2025-10-23 18:10:57] Command: exit | Result: Client disconnected
+[2025-10-27 14:58:11] [SYSTEM] Server constructor started
+[2025-10-27 14:58:11] [LOAD] Data loaded successfully from mini_redis_data.txt
+[2025-10-27 14:58:11] [LOAD] Data loaded successfully from file
+[2025-10-27 14:58:11] [SYSTEM] Cleaner thread started
+[2025-10-27 14:58:11] [SYSTEM] CleanerLoop entered

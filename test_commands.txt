@@ -1,0 +1,9 @@
+SET a 100
+TYPE a
+RENAME a b
+TYPE a
+TYPE b
+COPY b c
+TYPE c
+GET b
+GET c
